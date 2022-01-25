@@ -12,3 +12,5 @@ As a technical writer I’ve pre-dominantly worked on creating or maintaining th
 * Configuration Manual
 
 I’ve used MS-Word, RoboHelp, Arbor Epic, Visio and other company specific software to document. I've also prepared training and quality control documents.
+## Why Technical Writing?
+I particulary find it challenging to articulate ideas in a user understandable form. A technical writer has to don different caps to gather information, learn about the product or software one has to write, and write in a given a framework. The process excites me and I love to write.
