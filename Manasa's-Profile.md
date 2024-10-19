@@ -15,4 +15,6 @@ I’ve used MS-Word, RoboHelp, Arbor Epic, Visio and other company specific soft
 ### Deliverables as a Data Analyst
 As a data analyst, I've curated data according to a set of guidelines or requirements.
 ## Why Technical Writing?
-I particulary find it challenging to articulate ideas in a user understandable form. A technical writer has to don different caps to gather information, learn about the product or software one has to write, and write in a given a framework. The process excites me and I love to write.
+I particularly find it challenging to articulate ideas in a user understandable form. A technical writer has to don different caps to gather information, learn about the product or software one has to write, and write in a given a framework. The process excites me and I love to write.
+## Why Data Analysis?
+Data tells a story and the exciting part of the analyst is to figure out the story and see how it unfolds. I find the process very interesting. The possibilities in the use of data are endless and varied.
